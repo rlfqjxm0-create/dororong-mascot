@@ -1,7 +1,7 @@
 {
- "version": 1790594964,
+ "version": 1798110123,
  "files": {
-  "mascot.py": "67397352c5df66945679b95189aed2116ebaf4f3ac6633737baeb4e453a42380",
+  "mascot.py": "2a90cf68686b67c67d05276aa7fd18ae2f90a7d5ced38a93a7a3c8c2ff915b0d",
   "parts_dororong_gift/arm_key.png": "1a20520a92e7fba220c28198abe91cc991e14c42b8605da6692dd7c5a356bb49",
   "parts_dororong_gift/arm_pen.png": "457e108fb10fd4d5fd69907a25f849cbadc5e697e501ba39cefc8c656bddca38",
   "parts_dororong_gift/arm_right.png": "424b5670203314be96a4332ed79fe911b1f58c094f44452b67b7257019154d5e",
@@ -83,12 +83,12 @@
   "parts_dororong_gift/propx3_bit2.png": "9d28bfd716c99e6513f0c927176690742625781c5f6b6a29d9fc4411a7ab6735",
   "parts_dororong_gift/propx3_bit3.png": "a1819a39b916e8fe7030706e3d47f66f73c368973c9f5dc9ecbaf4e05e8e8e15",
   "parts_dororong_gift/pupils.png": "dbfcbaf8de9bb857e05939b83773e753e668515f078f6019d252cca4f7e8a5cf",
-  "parts_dororong_gift/seat.png": "6a5a2a60db37136f189a8e685fac00805f4d0335a130992d6ecaf634759849ce",
-  "parts_dororong_gift/seat_idle.png": "00e15c95e7272c76c3a146f03023465f4612114e967ca5f67c8b70f4d940b342",
-  "parts_dororong_gift/seat_meta.json": "ccaa1e2b55215b939f7a9f5c0f91505a608cf19a64746b6583d7573a7a434242",
-  "parts_dororong_gift/seat_pen.png": "b8d848e4da7c7fc704747fdb709c02a3c81c611f2075bac9a38a3174d6f3c4c8",
-  "parts_dororong_gift/seat_pen2.png": "1ff4d21cda7c0463c6aa4ccfdae28316fd11387dbd1aeaf155195c14b273660c",
-  "parts_dororong_gift/seat_type.png": "834d85a488a561a7e9cc6ac92fa3040c1cb9e84194761cdeb8d02953ffd868c0",
+  "parts_dororong_gift/seat.png": "7e8fc2fc98ae2aca10b9a02c82bbd16fc19f110237706e9e148debadbd8cc75c",
+  "parts_dororong_gift/seat_idle.png": "dacfc9d2350009fa2dbc8eae8ab401c8f13652f0da80899945b12425f4afab33",
+  "parts_dororong_gift/seat_meta.json": "06c08c1225c09dabbd7d01d6d28626d9bc20b47f3284103b9876bbf399415f60",
+  "parts_dororong_gift/seat_pen.png": "021c55777881c0f53e7cb1e2241b29f69fd9da4b010dcf6ebec615f4be40f85b",
+  "parts_dororong_gift/seat_pen2.png": "f54a144e8fdafad1c7a509773225cd47e3e1ef5491329aaa07ae4979f0a50d95",
+  "parts_dororong_gift/seat_type.png": "4ed465b0911b5a0b1d1984182219d07fcb9e28b72a30fceb8480204b288d2a30",
   "parts_dororong_gift/sky_dawn.png": "588c23959f0f6af3c8a5f75fb7eb14ed64d4e8ed567b04bddcf9c2592726c2c1",
   "parts_dororong_gift/sky_day.png": "8c836f9d19bfde652386227be759bd3cea9ead31c54f35c46eb639a74502445e",
   "parts_dororong_gift/sky_dusk.png": "357d5a58d58536cd07f06f291be1ea7be6866846a7b83c985a0bcd9af833f321",
@@ -579,14 +579,20 @@
   "stickers/textmaker.py": "f75a9e4e9cac8ac120ee2ac3bec6546572e1cb908f3bd6ca6605913b6f18f471",
   "stickers/__init__.py": "d77e3dc92cb353dced8d192c140643c6458bc3901facdf2e0a0d0830fa4244b7",
   "youtube_player.py": "cfe04eb4c6a7fb3f9470ad1cf539d384341bf104fb10ba891d430952cf2f6efe",
-  "parts_dororong/seat.png": "f285e1f091aa21d7677c37401282df48964e6c60ddf6f27089330add50855d30",
-  "parts_dororong/seat_idle.png": "ba088569543018fded72d5c5f43a79e64bba66e869adb67dc3f3193d7488f779",
-  "parts_dororong/seat_type.png": "229593c81f52b8fe239d93b8bfe81ad4ce48e349717cae3ab9109cec5c492092",
-  "parts_dororong/seat_pen.png": "52ffb87d3dd5116957535a50ff849ca9270b24fb05cf93fedb23599bb95e2b59",
-  "parts_dororong/seat_pen2.png": "83f2b4bee74a389dedb20aeadbab64bebc8ad1cd03c086a1aa32b4ea5c2dcce3",
-  "parts_dororong/seat_meta.json": "8c0ae9658f49eb76a991029b7788f4bd04dcc36ae038e55475b601fab6ad108e",
+  "parts_dororong/seat.png": "10d30308ed9713c7c19b20aa1a6f0dee89ea5ec830352dc1fe67dad75c1489ca",
+  "parts_dororong/seat_idle.png": "c0d8ebfc4e14b4c84162961273439a335cd9ef07ff2cc37cc83632ce2ecd9e90",
+  "parts_dororong/seat_type.png": "1f16d91994c738f87639816b5ce9df319ae9458124149a57027a0e3d3112e1f1",
+  "parts_dororong/seat_pen.png": "5030fc0315627c910a5386b33f643ac745f03b0f0a775d0684cc89cbdffac2d7",
+  "parts_dororong/seat_pen2.png": "56b138876a773c74190335f2125bc1507c36a9331fa5af9ac18fcfaeaa898d18",
+  "parts_dororong/seat_meta.json": "9e29de4079fa66478d2bb897ba91b16d0dc108f04fde20f4f84ee52181300553",
   "parts_dororong/wg_head.png": "ce59b9054cd073f72e1338372e9d60a959a0bbac3582150ea0115520a65b3c4f"
  },
- "notes": [],
- "silent": true
+ "notes": [
+  "**디자인이 전체적으로 새로워졌어요!** 타이머 카드·홈·뽀모도로·플레이리스트·쪽지함·월말정산·환경설정이 같은 색과 글꼴로 통일되고, 가장자리와 아이콘도 매끈해졌어요. 색은 캐릭터 색을 그대로 따라가요",
+  "**우클릭 메뉴와 환경설정을 정리했어요** — 자주 쓰는 것은 큰 단추로, 환경설정은 왼쪽 탭으로 나누고 찾기 칸을 넣었어요. '자석 모드'는 '작업 종료' 바로 위의 스위치로 켜고 꺼요",
+  "**'오늘도 수고했어요' 브리핑과 홈** — 브리핑은 하루를 한눈에 보게 다시 짰고, 홈은 지금 작업 중인 친구가 크게, 쉬는 친구는 아래 선반에 모여요. 게임은 홈의 '게임' 단추에 있어요",
+  "**기록이 더 안전해졌어요** — 컴퓨터를 끈 채로 날이 바뀌어도 전날 획·클릭 기록과 브리핑이 남고, 하루 기록을 10년까지 보관해요. '작업 타이머 표시'를 꺼도 시간은 계속 쌓여요",
+  "**얼굴의 흰 선을 없앴어요** — 앞머리와 눈 둘레에 가늘게 보이던 흰 선이 사라졌어요. 홈에 앉아 있는 모습도 새로 그렸어요",
+  "달라진 화면에서 이상하거나 불편한 곳이 보이면 화면을 찍어서 편하게 알려 주세요!"
+ ]
 }
